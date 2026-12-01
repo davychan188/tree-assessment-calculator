@@ -1335,5 +1335,138 @@
     "health": "",
     "structure": "",
     "form": ""
+  },
+  {
+    "id": 192,
+    "name": "Dead leader",
+    "health": "",
+    "structure": "",
+    "form": ""
+  },
+  {
+    "id": 193,
+    "name": "Burl",
+    "health": "",
+    "structure": "",
+    "form": ""
+  },
+  {
+    "id": 194,
+    "name": "Mechanical wounds on trunk",
+    "health": "",
+    "structure": "",
+    "form": ""
+  },
+  {
+    "id": 195,
+    "name": "Uproot",
+    "health": "",
+    "structure": "",
+    "form": ""
+  },
+  {
+    "id": 196,
+    "name": "Climber on trunk",
+    "health": "",
+    "structure": "",
+    "form": ""
+  },
+  {
+    "id": 197,
+    "name": "Crossing with T0591",
+    "health": "",
+    "structure": "",
+    "form": ""
+  },
+  {
+    "id": 198,
+    "name": "Crown covered by climber",
+    "health": "",
+    "structure": "",
+    "form": ""
+  },
+  {
+    "id": 199,
+    "name": "Girdling root",
+    "health": "",
+    "structure": "",
+    "form": ""
+  },
+  {
+    "id": 200,
+    "name": "Large stub",
+    "health": "",
+    "structure": "",
+    "form": ""
+  },
+  {
+    "id": 201,
+    "name": "Nails on the trunk",
+    "health": "",
+    "structure": "",
+    "form": ""
+  },
+  {
+    "id": 202,
+    "name": "Old girdling wounds on trunk",
+    "health": "",
+    "structure": "",
+    "form": ""
+  },
+  {
+    "id": 203,
+    "name": "Pruning wounds on trunk",
+    "health": "",
+    "structure": "",
+    "form": ""
+  },
+  {
+    "id": 204,
+    "name": "Trunk conflict with TG-T1485",
+    "health": "",
+    "structure": "",
+    "form": ""
+  },
+  {
+    "id": 205,
+    "name": "Trunk crossing with TG-T1484",
+    "health": "",
+    "structure": "",
+    "form": ""
+  },
+  {
+    "id": 206,
+    "name": "Trunk crossing with TG-T1486",
+    "health": "",
+    "structure": "",
+    "form": ""
+  },
+  {
+    "id": 207,
+    "name": "Trunk crossing with TG-T1487",
+    "health": "",
+    "structure": "",
+    "form": ""
+  },
+  {
+    "id": 208,
+    "name": "Trunk entangled by aerial root",
+    "health": "",
+    "structure": "",
+    "form": ""
+  },
+  {
+    "id": 209,
+    "name": "Trunk in conflict with adjacent trees",
+    "health": "",
+    "structure": "",
+    "form": ""
+  },
+  {
+    "id": 210,
+    "name": "Water Inundation",
+    "health": "",
+    "structure": "",
+    "form": ""
   }
 ]
