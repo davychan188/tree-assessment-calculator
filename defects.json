@@ -1339,9 +1339,9 @@
   {
     "id": 192,
     "name": "Dead leader",
-    "health": "",
-    "structure": "",
-    "form": ""
+    "health": "P",
+    "structure": "P",
+    "form": "P"
   },
   {
     "id": 193,
