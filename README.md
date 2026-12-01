@@ -12,7 +12,7 @@
 - **Suitability Remarks 代碼**
   - `a`：一律加上
   - `b`, `c`：高度達 3m，或 DBH 達 130mm（剛好 3m 或 130mm 亦加），或 Form / Health / Structure 任何一項為 P
-  - `d`：DBH 大過 700mm
+  - `d`：DBH 大於或等於 700mm
   - `e`：不自動加上
   - `f`：Form / Health / Structure 任何一項為 P
   - `g`：樹種為 *Leucaena leucocephala*
