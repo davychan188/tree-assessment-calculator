@@ -1102,7 +1102,7 @@
     "id": 158,
     "name": "Wound on trunk union",
     "health": "",
-    "structure": "",
+    "structure": "P",
     "form": ""
   },
   {
@@ -1151,7 +1151,7 @@
     "id": 165,
     "name": "Large area of exposed dead wood",
     "health": "",
-    "structure": "",
+    "structure": "P",
     "form": ""
   },
   {
@@ -1192,7 +1192,7 @@
   {
     "id": 171,
     "name": "Abnormal leaf color",
-    "health": "",
+    "health": "P",
     "structure": "",
     "form": ""
   },
@@ -1200,14 +1200,14 @@
     "id": 172,
     "name": "Wound on lower trunk",
     "health": "",
-    "structure": "",
+    "structure": "P",
     "form": ""
   },
   {
     "id": 173,
     "name": "Cavity on lower trunk",
     "health": "",
-    "structure": "",
+    "structure": "P",
     "form": ""
   },
   {
@@ -1220,9 +1220,9 @@
   {
     "id": 175,
     "name": "Upper trunk is dead",
-    "health": "",
-    "structure": "",
-    "form": ""
+    "health": "P",
+    "structure": "P",
+    "form": "P"
   },
   {
     "id": 176,
@@ -1291,8 +1291,8 @@
     "id": 185,
     "name": "One of the main trunk is dead",
     "health": "",
-    "structure": "",
-    "form": ""
+    "structure": "P",
+    "form": "P"
   },
   {
     "id": 186,
@@ -1318,9 +1318,9 @@
   {
     "id": 189,
     "name": "Tree lost whole crown",
-    "health": "",
-    "structure": "",
-    "form": ""
+    "health": "P",
+    "structure": "P",
+    "form": "P"
   },
   {
     "id": 190,
