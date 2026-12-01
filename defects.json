@@ -1328,5 +1328,12 @@
     "health": "",
     "structure": "",
     "form": ""
+  },
+  {
+    "id": 191,
+    "name": "Wound on trunk with decay",
+    "health": "",
+    "structure": "",
+    "form": ""
   }
 ]
