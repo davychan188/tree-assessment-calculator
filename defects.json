@@ -1333,7 +1333,7 @@
     "id": 191,
     "name": "Wound on trunk with decay",
     "health": "",
-    "structure": "",
+    "structure": "P",
     "form": ""
   },
   {
@@ -1374,7 +1374,7 @@
   {
     "id": 197,
     "name": "Crown covered by climber",
-    "health": "",
+    "health": "P",
     "structure": "",
     "form": ""
   },
@@ -1461,5 +1461,26 @@
     "health": "",
     "structure": "",
     "form": ""
+  },
+  {
+    "id": 210,
+    "name": "Co-dominant trunks with narrow angle",
+    "health": "",
+    "structure": "P",
+    "form": ""
+  },
+  {
+    "id": 211,
+    "name": "Crown in conflict with building",
+    "health": "",
+    "structure": "",
+    "form": "P"
+  },
+  {
+    "id": 212,
+    "name": "Trunk crossing",
+    "health": "",
+    "structure": "",
+    "form": "P"
   }
 ]
