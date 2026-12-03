@@ -23,4 +23,4 @@
 
 ## 檔案格式
 
-預設讀取名稱含 `Initial`、`Tree` 或 `Schedule` 的工作表，並按欄名識別 Tree No.、Scientific Name、Height、DBH、Form / Health / Structure、Suitability Remarks、Remarks 等（兼容前面有 Prohibited、TPRP/NEW 等額外欄的日程表）。
+預設讀取名稱含 `Initial`、`Tree` 或 `Schedule` 的工作表，並按欄名識別 Tree No.、Scientific Name、Height、DBH、Form / Health / Structure、Suitability Remarks、Remarks 等（兼容前面有 Prohibited、TPRP/NEW、Tree no. (AI) 等額外欄的日程表；樹號以「Tree No.」為準）。

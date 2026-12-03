@@ -524,6 +524,27 @@ function findCol(labels, pred) {
   return -1;
 }
 
+function findTreeNoCol(labels) {
+  const idxs = [];
+  for (let i = 0; i < labels.length; i++) {
+    if (normalize(labels[i]).includes("tree no")) idxs.push(i);
+  }
+  if (!idxs.length) return -1;
+  const rank = (i) => {
+    const n = normalize(labels[i]).replace(/[.]/g, "").replace(/\s+/g, " ").trim();
+    if (n === "tree no") return 0;
+    if (/\(ai\)/.test(n) || /\bai\b/.test(n)) return 2;
+    return 1;
+  };
+  idxs.sort((a, b) => rank(a) - rank(b) || a - b);
+  return idxs[0];
+}
+
+function isScheduleFootnote(treeNo) {
+  const t = normalize(treeNo);
+  return /^remarks for suitability/.test(t) || /^\([a-z0-9]{1,3}\)/.test(t);
+}
+
 function buildColumnMap(rows) {
   let headerRow = -1;
   for (let i = 0; i < Math.min(15, rows.length); i++) {
@@ -546,7 +567,7 @@ function buildColumnMap(rows) {
     prohibited: findCol(labels, n => n.includes("prohibited")),
     tprp: findCol(labels, n => n.includes("tprp")),
     group: findCol(labels, n => n.includes("tree group")),
-    treeNo: findCol(labels, n => n.includes("tree no")),
+    treeNo: findTreeNoCol(labels),
     drawing: findCol(labels, n => n.includes("drawing")),
     species: findCol(labels, n => n.includes("scientific") || (n.includes("species") && !n.includes("chinese"))),
     chinese: findCol(labels, n => n.includes("chinese")),
@@ -587,6 +608,7 @@ function parseWorkbook(data) {
     const species = cellText(cellAt(r, col.species));
     if (!treeNo) continue;
     if (/tree\s*no/i.test(treeNo) || /scientific/i.test(species)) continue;
+    if (isScheduleFootnote(treeNo)) continue;
     const tree = {
       part: cellAt(r, col.part) || "",
       prohibited: cellAt(r, col.prohibited) || "",
@@ -620,10 +642,22 @@ function parseWorkbook(data) {
 
 async function loadFile(file) {
   if (!file) return;
-  const data = await file.arrayBuffer();
-  allTrees = parseWorkbook(data);
-  originalData = JSON.parse(JSON.stringify(allTrees));
-  renderTable(document.getElementById("search").value);
+  const stats = document.getElementById("stats");
+  try {
+    const data = await file.arrayBuffer();
+    allTrees = parseWorkbook(data);
+    originalData = JSON.parse(JSON.stringify(allTrees));
+    renderTable(document.getElementById("search").value);
+    if (!allTrees.length) {
+      stats.innerHTML = "已讀取檔案，但找不到樹列。請確認工作表有「Tree No.」欄，以及資料列在標題之下。";
+    }
+  } catch (err) {
+    allTrees = [];
+    originalData = [];
+    renderTable();
+    const msg = err && err.message ? err.message : String(err);
+    stats.innerHTML = `無法讀取此 Excel：${escapeHtml(msg)}`;
+  }
 }
 
 document.getElementById("fileInput").addEventListener("change", (e) => loadFile(e.target.files[0]));
