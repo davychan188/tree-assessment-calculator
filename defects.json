@@ -641,7 +641,7 @@
     "name": "Multiple trunks",
     "health": "",
     "structure": "",
-    "form": ""
+    "form": "P"
   },
   {
     "id": 93,
@@ -1481,6 +1481,13 @@
     "name": "Trunk crossing",
     "health": "",
     "structure": "",
+    "form": "P"
+  },
+  {
+    "id": 213,
+    "name": "Leaning with reoriented growth",
+    "health": "",
+    "structure": "P",
     "form": "P"
   }
 ]
