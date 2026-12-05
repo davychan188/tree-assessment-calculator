@@ -6,8 +6,8 @@
 
 ## 規則
 
-- **Form / Health / Structure**：Remarks 逐項配對官方 213 項缺陷名單。該項若標示 P，對應評分便為 P；否則為 A。空 Remarks 時 Health / Structure 留空，Form 為 A。
-- **Dead tree**：Form、Health、Structure 皆為 P。
+- **Form / Health / Structure**：Remarks 逐項配對官方 219 項缺陷名單。該項若標示 P，對應評分便為 P；否則為 A。空 Remarks 時 Health / Structure 留空，Form 為 A。
+- **Dead tree**：樹種精確為 Dead tree（不分大小寫）時，Form、Health、Structure 皆為「-」。
 - **Leucaena leucocephala**（銀合歡）：Form 及 Structure 為 P。
 - **Suitability Remarks 代碼**
   - `a`：一律加上

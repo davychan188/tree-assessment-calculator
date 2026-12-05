@@ -802,7 +802,7 @@
     "name": "Severely sparse foliage",
     "health": "P",
     "structure": "",
-    "form": ""
+    "form": "P"
   },
   {
     "id": 116,
@@ -858,7 +858,7 @@
     "name": "Sparse foliage",
     "health": "P",
     "structure": "",
-    "form": ""
+    "form": "P"
   },
   {
     "id": 124,
@@ -1489,5 +1489,47 @@
     "health": "",
     "structure": "P",
     "form": "P"
+  },
+  {
+    "id": 214,
+    "name": "Cavity on trunk base",
+    "health": "",
+    "structure": "P",
+    "form": ""
+  },
+  {
+    "id": 215,
+    "name": "Decay on trunk base",
+    "health": "",
+    "structure": "P",
+    "form": "P"
+  },
+  {
+    "id": 216,
+    "name": "Large wound on trunk base",
+    "health": "",
+    "structure": "P",
+    "form": ""
+  },
+  {
+    "id": 217,
+    "name": "Wounds on branches",
+    "health": "",
+    "structure": "",
+    "form": ""
+  },
+  {
+    "id": 218,
+    "name": "Soil crack",
+    "health": "",
+    "structure": "P",
+    "form": ""
+  },
+  {
+    "id": 219,
+    "name": "Trunk against by adjacent tree",
+    "health": "",
+    "structure": "P",
+    "form": ""
   }
 ]
